@@ -1,293 +1,139 @@
-.pagelanding {
-  	width: 100%;
-  	position: relative;
-  	height: 3230px;
-  	text-align: left;
-  	font-size: 30px;
-  	color: #fff;
-  	font-family: 'Luckiest Guy';
-}
-.barrafinal {
-  	position: absolute;
-  	top: 3168px;
-  	left: 0px;
-  	width: 100%;
-  	height: 62px;
-  	font-family: 'Lucida Sans Unicode';
-	background-color: #535353;
+body {
+	background-color: #313131;
+
 }
 
-.desenvolvido-por-onofre {
-  	position: absolute;
-	display: block;
-	margin: 0% auto;
-  	top: 8px;
-  	left: 625px;
+.sidebar {
+	margin-top: 0%;
 	width: 100%;
-	font-size: 30px;
+	background-color: rgb(120, 75, 163);
+	box-shadow: 3px 3px 2px black
 }
-.conteiner {
-  	position: absolute;
-	display: flex;
-  	top: 1337px;
-  	left: 205px;
-  	width: 1509px;
-  	height: 1502px;
-}
-.conteinergroup2 {
-  	position: absolute;
-  	top: 991px;
-  	left: 0px;
-  	width: 1509px;
-  	height: 511px;
-}
-.card1 {
-  	position: absolute;
-  	top: 0px;
-  	left: 0px;
-  	box-shadow: 8px 10px 4px rgba(0, 0, 0, 0.25);
-  	width: 306px;
-  	height: 511px;
-}
-.card1-child {
-  	position: absolute;
-  	top: 0px;
-  	left: 0px;
-  	border-radius: 12px;
-  	background-color: #72517b;
-  	width: 306px;
-  	height: 511px;
-}
-.captura-de-tela-2024-11-09-155 {
-  	position: absolute;
-  	top: 55px;
-  	left: 36px;
-  	width: 221px;
-  	height: 156px;
-  	object-fit: cover;
-}
-.nome-descrio-atualizado-container {
-  	position: absolute;
-  	top: 274px;
-  	left: 36px;
-  	display: inline-block;
-  	width: 221px;
-  	height: 207px;
-}
-.nome {
-  	margin: 0;
-}
-.card2 {
-  	position: absolute;
-  	top: 0px;
-  	left: 401px;
-  	box-shadow: 8px 12px 4px rgba(0, 0, 0, 0.25);
-  	width: 306px;
-  	height: 511px;
-}
-.captura-de-tela-2024-11-09-202 {
-  	position: absolute;
-  	top: 55px;
-  	left: 42px;
-  	width: 207px;
-  	height: 156px;
-  	object-fit: cover;
-}
-.pagelanding-nome-descrio-atualizado-container {
-  	position: absolute;
-  	top: 274px;
-  	left: 42px;
-  	display: inline-block;
-  	width: 221px;
-  	height: 207px;
-}
-.card3 {
-  	position: absolute;
-  	top: 0px;
-  	left: 802px;
-  	box-shadow: 8px 12px 4px rgba(0, 0, 0, 0.25);
-  	width: 306px;
-  	height: 511px;
-}
-.nome-descrio-atualizado-container2 {
-  	position: absolute;
-  	top: 274px;
-  	left: 48px;
-  	display: inline-block;
-  	width: 221px;
-  	height: 207px;
-}
-.card4 {
-  	position: absolute;
-  	top: 0px;
-  	left: 1203px;
-  	box-shadow: 8px 12px 4px rgba(0, 0, 0, 0.25);
-  	width: 306px;
-  	height: 511px;
-}
-.captura-de-tela-2024-11-08-155 {
-  	position: absolute;
-  	top: 55px;
-  	left: 37px;
-  	width: 231px;
-  	height: 147px;
-  	object-fit: cover;
-}
-.nome-descrio-atualizado-container3 {
-  	position: absolute;
-  	top: 274px;
-  	left: 54px;
-  	display: inline-block;
-  	width: 221px;
-  	height: 207px;
-}
-.conteinergroup1 {
-  	position: absolute;
-  	top: 302px;
-  	left: 0px;
-  	width: 1509px;
-  	height: 511px;
-}
-.projetos {
-  	position: absolute;
-  	top: 0px;
-  	left: 578px;
-  	font-size: 64px;
-  	text-align: center;
-  	display: inline-block;
-  	width: 354px;
-  	height: 68px;
-}
-.apresentao {
-  	position: absolute;
-  	top: 515px;
-  	left: 155px;
-  	width: 572px;
-  	height: 609px;
-  	text-align: center;
-  	font-size: 40px;
-}
-.captura-de-tela-2024-11-15-233 {
-  	position: absolute;
-  	top: 0px;
-  	left: 86px;
-  	width: 378px;
-  	height: 326px;
-  	object-fit: cover;
-}
-.tecnologias {
-  	position: absolute;
-  	top: 396px;
-  	left: 86px;
-  	display: inline-block;
-  	width: 400px;
-  	height: 49px;
-}
-.icons {
-  	position: absolute;
-  	top: 508.76px;
-  	left: 0px;
-  	width: 572px;
-  	height: 100.2px;
-}
-.icons8-programao-c-48-1 {
-  	position: absolute;
-  	top: 0px;
-  	left: 0px;
-  	width: 91.4px;
-  	height: 91.4px;
-  	object-fit: cover;
-}
-.icons8-logo-java-coffee-cup-48 {
-  	position: absolute;
-  	top: 4.42px;
-  	left: 113.71px;
-  	width: 91.4px;
-  	height: 91.4px;
-  	object-fit: cover;
-}
-.icons8-python-48-1 {
-  	position: absolute;
-  	top: 4.42px;
-  	left: 231.44px;
-  	width: 91.4px;
-  	height: 91.4px;
-  	object-fit: cover;
-}
-.icons8-linguagem-lua-48-1 {
-  	position: absolute;
-  	top: 4.42px;
-  	left: 349.18px;
-  	width: 91.4px;
-  	height: 91.4px;
-  	object-fit: cover;
-}
-.icons8-github-50-1 {
-  	position: absolute;
-  	top: 8.83px;
-  	left: 480.6px;
-  	width: 91.4px;
-  	height: 91.4px;
-  	object-fit: cover;
-}
-.apresentao-child {
-  	position: absolute;
-  	top: 474px;
-  	left: 43px;
-  	border-top: 1px solid #fff;
-  	box-sizing: border-box;
-  	width: 471px;
-  	height: 1px;
-}
-.sobremimbar {
-  	position: absolute;
-  	top: 473px;
-  	left: 891px;
-  	width: 960px;
-  	height: 476px;
-  	font-size: 26px;
-  	font-family: 'Istok Web';
-}
-.sobremimbar-child {
-  	position: absolute;
-  	top: 0px;
-  	left: 98px;
-  	box-shadow: 11px 11px 11.6px #9f71aa;
-  	border-radius: 28px;
-  	background-color: #535353;
-  	width: 764px;
-  	height: 438px;
-}
-.sou-um-desenvolvedor-container {
-  	position: absolute;
-  	top: 142px;
-  	left: 170px;
-  	display: inline-block;
-  	width: 653px;
-  	height: 334px;
-}
-.sou-um-desenvolvedor {
-  	margin: 0;
-  	white-space: pre-wrap;
-}
-.sobre-mim {
-  	position: absolute;
-  	top: 47px;
-  	left: 0px;
-  	font-size: 40px;
-  	font-family: 'Luckiest Guy';
-  	text-align: center;
-  	display: inline-block;
-  	width: 960px;
-  	height: 95px;
-}
+
 .sidebar-icon {
-  	position: absolute;
-  	top: 0px;
-  	left: 0px;
-  	width: 184px;
-  	height: 211px;
-  	object-fit: cover;
+	display: flex;
+	margin-inline: 50%;
+	width: 10%;
+	object-fit: cover;
+	width: 6%;
+}
+
+.apresentao {
+	display: flex;
+	flex-direction: row;
+	column-gap: 45%;
+	max-width: 100%;
+	margin-top: 1%;
+	margin-left: 1%;
+	margin-right: 1%;
+	background-color: aliceblue;
+}
+
+.tecnologiasbar{
+	width: calc();
+}
+
+.tecnologias {
+	text-align: center;
+	margin-left: 5%;
+}
+
+.icons {
+	display: flex;
+	flex-direction: row;
+	padding-left: 5px;
 
 }
 
+.iconc {
+	width: 50px;
+	height: 50px;
+}
+
+.iconsjava {
+	width: 50px;
+	height: 50px;
+}
+
+.iconsp {
+	width: 50px;
+	height: 50px;
+}
+
+.iconslua {
+	width: 50px;
+	height: 50px;
+}
+
+.iconsgithub {
+	width: 50px;
+	height: 50px;
+}
+
+
+.sobremimbar {
+	padding-left: 10%;
+	background-color: aqua;
+
+
+
+}
+
+.sobre-mim {
+	text-align: center;
+	margin-left: 40%;
+	margin-right: 50%;
+	width: 100px;
+	font-size: large;
+
+}
+
+.sobremimconteiner {
+	text-align: center;
+	padding: 0%;
+
+}
+
+.projetos {
+	text-align: left;
+	margin-top: 5px;
+	margin-left: 50%;
+	margin-right: 50%;
+	margin-bottom: 5px;
+	font-size: 50px;
+
+}
+
+.conteiner {
+	
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 20px;
+	background-color: antiquewhite;
+}
+
+.card1 {
+	width: 125px;
+	height: 25%;
+}
+
+.card2 {
+	width: 125px;
+	height: 25%;
+}
+
+.card3 {
+	width: 125px;
+	height: 25%;
+}
+
+.card4 {
+	width: 125px;
+	height: 25%;
+}
+
+.barrafinal{
+	margin-top: 100%;
+	text-align: center;
+	background-color: aliceblue;
+}
